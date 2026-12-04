@@ -11,6 +11,12 @@
 #     --flag[=true|false] in the help and the CLI reference;
 #   - TypeScript stays below 6.1 while typescript-eslint supports no later.
 # Lift a hold by deleting its entry, not by merging a pull request around it.
+#
+# These version updates consider direct dependencies only. A vulnerable
+# indirect one, like otel/trace in 24.2, is the business of Dependabot security
+# updates, which are switched on in the repository settings (24.3) and open
+# their own pull request from the alert. Do not widen the updates here to
+# "dependency-type: all" for that: it would bring every indirect module weekly.
 
 version: 2
 

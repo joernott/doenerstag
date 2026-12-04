@@ -1372,3 +1372,29 @@ committing static/ at all.
 ### Prompt 94
 
 > go ahead with sprint 23 and create release 0.7.1 from it
+
+---
+
+### Prompt 95
+
+> I merged a pull request for Doenerstag and noticed that the vulnerability
+> checks were failin in the actions. Please have a look and check whther the go
+> code is also part of the dependabot checks. I would have expected an
+> update-PR for the vulerable libraries, too
+
+Found GO-2026-6974 in the indirect otel/trace 1.44.0; Dependabot's version
+updates cover direct dependencies only, and its security updates were off.
+
+---
+
+### Prompt 96
+
+> yes, do both
+
+Sprint 24: security updates switched on, otel moved to 1.47.0.
+
+---
+
+### Prompt 97
+
+> yes, squash it and release 0.7.2
