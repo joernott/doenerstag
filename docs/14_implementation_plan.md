@@ -882,13 +882,14 @@ longer keeps its own output in the repository. Released as 0.7.1.
 
 **Goal:** the first Go advisory after 0.7.1 failed CI's govulncheck on `main`,
 and Dependabot opened no pull request for it. Fix the advisory and close the
-gap that let it through.
+gap that let it through. Released as 0.7.2.
 
 | ID   | Task                                                                                    | Size | Spec |
 | ---- | ----------------------------------------------------------------------------------------- | :--: | ---- |
 | ✅ 24.1 | Dependabot's npm pull request #5, merged into `main` after 0.7.1, cherry-picked onto this branch, so that squashing sprint 24 into `main` keeps it rather than reverting it | S | -- |
 | ✅ 24.2 | **Security.** GO-2026-6974 (GHSA-q7gw-24fr-5p69): `go.opentelemetry.io/otel/trace` 1.44.0, an indirect dependency through testcontainers and the Docker client's `otelhttp`, reachable from our code. `otel`, `otel/trace` and `otel/metric` moved to 1.47.0; `go mod tidy` adds `otel/log` 1.47.0 and logr 1.4.4 with them | S | [08](08_technologies.md) |
 | ✅ 24.3 | Why no pull request came: Dependabot's version updates (23.4) consider direct dependencies only, and the repository's Dependabot *security* updates were switched off, so alert #1 for the advisory stayed an alert. Security updates switched on in the repository settings (2026-12-04); they open a pull request for a vulnerable dependency, indirect ones included. Version updates stay on direct dependencies, which keeps the weekly pull requests to what we chose. `dependabot.yml` says so | S | [08](08_technologies.md) |
+| ✅ 24.4 | Version references moved to 0.7.2, the README's status names what is new since 0.7.1, sprint 24 squashed into `main` and released as 0.7.2 | S | [10](10_operations.md) |
 
 ---
 

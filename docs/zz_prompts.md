@@ -1392,3 +1392,9 @@ updates cover direct dependencies only, and its security updates were off.
 > yes, do both
 
 Sprint 24: security updates switched on, otel moved to 1.47.0.
+
+---
+
+### Prompt 97
+
+> yes, squash it and release 0.7.2
