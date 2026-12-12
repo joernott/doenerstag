@@ -27,7 +27,7 @@
     "swagger-ui-dist": "^5.36.0",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
   },
   "allowScripts": {
