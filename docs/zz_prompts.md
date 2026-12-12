@@ -1398,3 +1398,17 @@ Sprint 24: security updates switched on, otel moved to 1.47.0.
 ### Prompt 97
 
 > yes, squash it and release 0.7.2
+
+---
+
+### Prompt 98
+
+> there are acouple of dependabot messages coming in. Please merge them as well
+> and create v0.7.3 from it
+
+---
+
+### Prompt 99
+
+> I merged some dependabot PR into main. Please merge it into sprint 25, check
+> for more updates, test and move the 0.7.3 tag to the latest commit

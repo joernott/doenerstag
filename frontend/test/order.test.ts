@@ -1438,6 +1438,9 @@ describe("the chat on the order page", () => {
     }
     field.value = "  Bin da  ";
     // Enter in a text field submits its form; jsdom does not simulate the key.
+    // A form outside the document is not submitted (jsdom 31.2 follows the
+    // specification here), and on the real page it is always inside it.
+    document.body.append(rendered);
     compose.requestSubmit();
     await settle(20);
 
@@ -1458,6 +1461,8 @@ describe("the chat on the order page", () => {
     const rendered = await orderPage(app, "o1", { factory: silentFactory });
     await settle();
 
+    // In the document, or jsdom would not submit and this would pass vacuously.
+    document.body.append(rendered);
     rendered.querySelector<HTMLFormElement>(".chat-compose")?.requestSubmit();
     await settle();
     expect(server.calls.some((call) => call.method === "POST")).toBe(false);

@@ -35,7 +35,7 @@ func newReopenWriter(path string) (*reopenWriter, error) {
 // open replaces the current file handle with a freshly opened one. The caller
 // must not hold the mutex.
 func (w *reopenWriter) open() error {
-	file, err := os.OpenFile(w.path, os.O_CREATE|os.O_WRONLY|os.O_APPEND, logFileMode)
+	file, err := os.OpenFile(w.path, os.O_CREATE|os.O_WRONLY|os.O_APPEND, logFileMode) //nolint:gosec // 0640 on purpose, as logrotate creates it; see logFileMode
 	if err != nil {
 		return fmt.Errorf("open log file %s: %w", w.path, err)
 	}
