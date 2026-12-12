@@ -13,11 +13,21 @@ everyone who can reach it is trusted, and it needs no internet access to run.
 
 ## Status
 
-**0.7.2.** Everything the specification describes is built: accounts and
+**0.7.3.** Everything the specification describes is built: accounts and
 sessions, restaurants with menus and opening hours, orders with a deadline and a
 pickup or delivery time, per-person items, a summary page for whoever is calling
 the restaurant, a chat on every order, votes on where to order, live updates
 over SSE, German, English and French, and an administration surface.
+
+New in 0.7.3:
+
+- **For contributors:** cross-spawn, used by the frontend's build and test
+  tools, moves to 7.1.2 for three command-injection advisories that affect
+  Windows. It is not part of the binary.
+- golang-jwt moves to 5.4.0, `golang.org/x/crypto` to 0.61.0 and the other
+  `golang.org/x` modules to their current releases, and the frontend's
+  development tools take their minor and patch updates. No change in
+  behaviour.
 
 New in 0.7.2:
 
@@ -69,13 +79,13 @@ Four ways, all from the same source with the same version stamp:
 
 ```sh
 # Debian and Ubuntu
-apt install ./doenerstag_0.7.2-1_amd64.deb
+apt install ./doenerstag_0.7.3-1_amd64.deb
 
 # RHEL, Fedora, Rocky, Alma, openSUSE
-dnf install ./doenerstag-0.7.2-1.x86_64.rpm
+dnf install ./doenerstag-0.7.3-1.x86_64.rpm
 
 # Container
-docker pull docker.io/joernott/doenerstag:0.7.2
+docker pull docker.io/joernott/doenerstag:0.7.3
 
 # Anything else: the .tar.gz or the .zip from the release page
 ```

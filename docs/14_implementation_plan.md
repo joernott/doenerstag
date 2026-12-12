@@ -891,6 +891,24 @@ gap that let it through. Released as 0.7.2.
 | ✅ 24.3 | Why no pull request came: Dependabot's version updates (23.4) consider direct dependencies only, and the repository's Dependabot *security* updates were switched off, so alert #1 for the advisory stayed an alert. Security updates switched on in the repository settings (2026-12-04); they open a pull request for a vulnerable dependency, indirect ones included. Version updates stay on direct dependencies, which keeps the weekly pull requests to what we chose. `dependabot.yml` says so | S | [08](08_technologies.md) |
 | ✅ 24.4 | Version references moved to 0.7.2, the README's status names what is new since 0.7.1, sprint 24 squashed into `main` and released as 0.7.2 | S | [10](10_operations.md) |
 
+## Sprint 25 — The first week of Dependabot pull requests
+
+**Goal:** take the pull requests Dependabot opened after 0.7.2, the first
+security update among them, and release them as 0.7.3. The pull requests were
+merged into `main` on GitHub and are cherry-picked onto this branch, so that the
+sprint branch carries them and the release squash leaves `main`'s tree as the
+sprint's.
+
+| ID   | Task                                                                                    | Size | Spec |
+| ---- | ----------------------------------------------------------------------------------------- | :--: | ---- |
+| ✅ 25.1 | Pull request #7: `github.com/golang-jwt/jwt/v5` 5.3.1 to 5.4.0 | S | [08](08_technologies.md) |
+| ✅ 25.2 | Pull request #8, the npm minor and patch group: Playwright 1.65.2, `@types/node` 26.6.11, ESLint 10.16.0, globals 17.15.0, Vitest 5.1.2 | S | [08](08_technologies.md) |
+| ✅ 25.3 | **Security.** Pull request #9, the first that security updates (24.3) opened: cross-spawn 7.0.6 to 7.1.2 for alerts #2-#4 (GHSA-ghv9-86vm-4v8m critical, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f high), command and argument injection on Windows. cross-spawn is a transitive development dependency: it runs in the build and the tests, never in the binary | S | [08](08_technologies.md) |
+| ✅ 25.4 | Pull requests #10, #11 and #12: minimatch 11.0.10, `golang.org/x/crypto` 0.60.0, typescript-eslint 8.75.0 | S | [08](08_technologies.md) |
+| ✅ 25.5 | What had appeared since Dependabot's last run, within each major: `golang.org/x/crypto` 0.61.0, `x/image` 0.49.0, `x/term` 0.49.0, `x/text` 0.45.0 (and with them `x/net` 0.64.0, `x/sys` 0.51.0), Playwright 1.66.0, `@types/node` 26.6.12, ESLint 10.17.0, jsdom 31.2.0. pflag stays at 1.0.10 (22.1); TypeScript 7 is a major and waits | S | [08](08_technologies.md) |
+| ✅ 25.5.1 | jsdom 31.2 no longer submits a form outside the document, as the specification says. The two chat tests that call `requestSubmit()` put the order page into the document first; without that the empty-message test passed without submitting anything | S | — |
+| ✅ 25.6 | Version references moved to 0.7.3, the README's status names what is new since 0.7.2, sprint 25 squashed into `main` and released as 0.7.3 | S | [10](10_operations.md) |
+
 ---
 
 ## Deliberately not in this plan
