@@ -1412,3 +1412,16 @@ Sprint 24: security updates switched on, otel moved to 1.47.0.
 
 > I merged some dependabot PR into main. Please merge it into sprint 25, check
 > for more updates, test and move the 0.7.3 tag to the latest commit
+
+---
+
+### Prompt 100
+
+> before releasing, please have a look ad the readme. it is still referencing
+> v0.1.0 in its installation instructions
+
+---
+
+### Prompt 101
+
+> yes, fix both README points on sprint-25 and main and release 0.7.3

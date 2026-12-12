@@ -70,11 +70,11 @@ New in 0.7.0:
   majors.
 - Accessible names: the logo link and a category's Edit and Availability
   buttons now start with the words they show, so voice control finds them.
+- One migration: run `doenerstag update` after installing 0.7.0 or anything
+  later over a version before it.
 
-One migration comes with it, so run `doenerstag update` after installing.
-
-Still a 0.x release, and marked as a pre-release for the reason it was at
-0.1.0: it works, and not many people have used it yet.
+Still a 0.x release, and marked as a pre-release: it works, and not many
+people have used it yet.
 
 ## Install
 

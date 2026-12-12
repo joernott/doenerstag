@@ -909,6 +909,7 @@ sprint's.
 | ✅ 25.5.1 | jsdom 31.2 no longer submits a form outside the document, as the specification says. The two chat tests that call `requestSubmit()` put the order page into the document first; without that the empty-message test passed without submitting anything | S | — |
 | ✅ 25.5.2 | **Security.** Go 1.27.5, released while the sprint was in CI, for GO-2026-7037, -7038, -7039, -7049, -7051 and -7052 in `net/http`, `net/http/httputil`, `mime/multipart` and `encoding/json`, which `govulncheck` finds the server reaching. `GO_VERSION` in both workflows and `contrib/setup_dev_pipeline.sh` together. golangci-lint 2.16.0, which came with it, flags the log file's mode 0640 (G302): kept, as logrotate creates it, and marked so | S | [08](08_technologies.md) |
 | ✅ 25.6 | Version references moved to 0.7.3, the README's status names what is new since 0.7.2, sprint 25 squashed into `main` and released as 0.7.3 | S | [10](10_operations.md) |
+| ✅ 25.6.1 | The README's status after the release: the note that a migration comes with it belonged to 0.7.0 and stood after the whole list, as if 0.7.3 brought one; it is now an item under 0.7.0. The pre-release sentence no longer names 0.1.0. `v0.7.3` moved to the commit that carries this, and the release rebuilt from it | S | — |
 
 ---
 
