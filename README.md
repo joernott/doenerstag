@@ -21,6 +21,9 @@ over SSE, German, English and French, and an administration surface.
 
 New in 0.7.3:
 
+- **Security.** Built with Go 1.27.5, which fixes six advisories in the
+  standard library's HTTP, multipart and JSON code (GO-2026-7037, -7038,
+  -7039, -7049, -7051 and -7052) that the server reaches.
 - **For contributors:** cross-spawn, used by the frontend's build and test
   tools, moves to 7.1.2 for three command-injection advisories that affect
   Windows. It is not part of the binary.

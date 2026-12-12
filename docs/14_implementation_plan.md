@@ -907,6 +907,7 @@ sprint's.
 | ✅ 25.4 | Pull requests #10, #11 and #12: minimatch 11.0.10, `golang.org/x/crypto` 0.60.0, typescript-eslint 8.75.0 | S | [08](08_technologies.md) |
 | ✅ 25.5 | What had appeared since Dependabot's last run, within each major: `golang.org/x/crypto` 0.61.0, `x/image` 0.49.0, `x/term` 0.49.0, `x/text` 0.45.0 (and with them `x/net` 0.64.0, `x/sys` 0.51.0), Playwright 1.66.0, `@types/node` 26.6.12, ESLint 10.17.0, jsdom 31.2.0. pflag stays at 1.0.10 (22.1); TypeScript 7 is a major and waits | S | [08](08_technologies.md) |
 | ✅ 25.5.1 | jsdom 31.2 no longer submits a form outside the document, as the specification says. The two chat tests that call `requestSubmit()` put the order page into the document first; without that the empty-message test passed without submitting anything | S | — |
+| ✅ 25.5.2 | **Security.** Go 1.27.5, released while the sprint was in CI, for GO-2026-7037, -7038, -7039, -7049, -7051 and -7052 in `net/http`, `net/http/httputil`, `mime/multipart` and `encoding/json`, which `govulncheck` finds the server reaching. `GO_VERSION` in both workflows and `contrib/setup_dev_pipeline.sh` together. golangci-lint 2.16.0, which came with it, flags the log file's mode 0640 (G302): kept, as logrotate creates it, and marked so | S | [08](08_technologies.md) |
 | ✅ 25.6 | Version references moved to 0.7.3, the README's status names what is new since 0.7.2, sprint 25 squashed into `main` and released as 0.7.3 | S | [10](10_operations.md) |
 
 ---
